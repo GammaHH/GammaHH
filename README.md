@@ -1,6 +1,6 @@
 <div align="center">
 
-# ΓHH · Any% Automation
+# ΓHH · The Any% Automation RAW Netherite 
 
 Speedrunning the boring parts, so there's **time for the fun ones**.
 
