@@ -4,7 +4,7 @@
 
 ⏱️ *Any% Automation. Still grinding for that GLINT.* ✨
 
-⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
+⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀 · ⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
 
 | Split | Run | Status |
 |:---:|:---|:---:|
@@ -16,7 +16,7 @@
 
 Speedrunning the boring parts, so there's **time for the fun ones**.
 
-⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
+⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀 · ⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
 
 <sub><b>Current category:</b> Windows% Glitchless, no reset. Still looking for the fortress.</sub>
 
