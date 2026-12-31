@@ -2,7 +2,7 @@
 
 # ΓHH · the RAW Netherite🟫
 
-⏱️*Any% Automation. Still grinding for that GLINT.*✨
+⏱️ *Any% Automation. Still grinding for that GLINT.* ✨
 
 ⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
 
