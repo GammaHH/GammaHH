@@ -1,6 +1,8 @@
 <div align="center">
 
-# ΓHH · The Any% Automation RAW Netherite 
+# ΓHH · Any% Automation
+
+*RAW Netherite. Still need some GLINT on my projects.*
 
 Speedrunning the boring parts, so there's **time for the fun ones**.
 
