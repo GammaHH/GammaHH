@@ -9,7 +9,7 @@
 | Split | Run | Status |
 |:---:|:---|:---:|
 | 🎹 | [Pianoize](https://github.com/zeikar/pianoize): Windows fixes, merged upstream | ✅ |
-| 🌏 | [Slimefun5](https://github.com/GammaHH/Slimefun5-zhTranslation): Traditional Chinese localization | ✅ |
+| 🌏 | [Slimefun5](https://github.com/GammaHH/Slimefun5-zhTranslation): Traditional Chinese localization/Database | ✅ |
 | 🔎 | [Pub-Tool](https://github.com/GammaHH/Pub-Tool): PubMed search you can explain | 🏃 |
 | 🪝 | [Dune-Agent-Hooks](https://github.com/GammaHH/Dune-Agent-Hooks): approval gates for coding agents | 🏃 |
 | 🧠 | [Local-LLM-Lab](https://github.com/GammaHH/Local-LLM-Lab): local LLM evaluation | 🏃 |
