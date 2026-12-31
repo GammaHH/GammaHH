@@ -1,6 +1,6 @@
 # ΓHH · Any% Automation
 
-Speedrunning the boring parts, so there's time for the fun ones.
+Speedrunning the boring parts, so there's **time for the fun ones**.
 
 | Split | Run | Status |
 |---|---|---|
