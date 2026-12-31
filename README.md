@@ -1,10 +1,10 @@
 <div align="center">
 
-# ΓHH · the RAW Netherite
+# ΓHH · the RAW Netherite🟫
 
-*Any% Automation. Still grinding for that GLINT.*
+⏱️*Any% Automation. Still grinding for that GLINT.*✨
 
-
+⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
 
 | Split | Run | Status |
 |:---:|:---|:---:|
@@ -16,6 +16,8 @@
 
 Speedrunning the boring parts, so there's **time for the fun ones**.
 
-**Current category:** Windows% Glitchless, no reset. Still looking for the fortress.
+⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
+
+<sub><b>Current category:</b> Windows% Glitchless, no reset. Still looking for the fortress.</sub>
 
 </div>
