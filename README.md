@@ -17,7 +17,8 @@
 Speedrunning the boring parts, so there's **time for the fun ones**.
 
 ⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀 · ⛏️🟫🔥✨⚒️🧪⚙️⏱️🚀
-
-<sub><b>Current category:</b> Windows% Glitchless, no reset. Still looking for the fortress.</sub>
-
 </div>
+
+```math
+\color{gray}{\small\textsf{Current category: Windows\% Glitchless, no reset. Still looking for the fortress.}}
+```
