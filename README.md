@@ -4,7 +4,7 @@
 
 *RAW Netherite. Still need some GLINT on my projects.*
 
-Speedrunning the boring parts, so there's **time for the fun ones**.
+
 
 | Split | Run | Status |
 |:---:|:---|:---:|
@@ -14,6 +14,8 @@ Speedrunning the boring parts, so there's **time for the fun ones**.
 | 🪝 | [Dune-Agent-Hooks](https://github.com/GammaHH/Dune-Agent-Hooks): approval gates for coding agents | 🏃 |
 | 🧠 | [Local-LLM-Lab](https://github.com/GammaHH/Local-LLM-Lab): local LLM evaluation | 🏃 |
 
-**Current category:** Windows%, no reset.
+Speedrunning the boring parts, so there's **time for the fun ones**.
+
+**Current category:** Windows% Glitchless, no reset. Still looking for the fortress.
 
 </div>
