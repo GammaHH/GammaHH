@@ -23,7 +23,7 @@ Speedrunning the boring parts, so there's **time for the fun ones**.
 \color{gray}{\small\textsf{Current category: Windows\% Glitchless, no reset. Still looking for the fortress.}}
 ```
 <details>
-<summary><b>⛏️ MINEAGENTS V3.1 · My Automation Tech Tree</b></summary>
+<summary><b>⛏️ Automation Tech Tree ⛏️</b></summary>
 
 <p align="center">
   <img src="./assets/MineAgents-V3.1.png"
