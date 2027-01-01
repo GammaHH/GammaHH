@@ -26,6 +26,21 @@ Speedrunning the boring parts, so there's **time for the fun ones**.
 <summary><b>⚙️ How I speedrun development · Agent Workflow V3.1</b></summary>
 
 ```mermaid
+---
+config:
+  htmlLabels: false
+  theme: base
+  themeVariables:
+    fontFamily: "Arial, sans-serif"
+    fontSize: "14px"
+  flowchart:
+    padding: 20
+    nodeSpacing: 35
+    rankSpacing: 40
+    useMaxWidth: true
+    curve: basis
+---
+
 flowchart TD
     HH["⛏️ ΓHH<br/>Human"]
     GPT["🐉 ChatGPT<br/>Architect"]
