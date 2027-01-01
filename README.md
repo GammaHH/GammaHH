@@ -27,9 +27,9 @@ Speedrunning the boring parts, so there's **time for the fun ones**.
 
 ```mermaid
 flowchart TD
-    HH["⛏️ ΓHH · Human"]
-    GPT["🐉 ChatGPT · Architect"]
-    CX["🛠️ Codex · Orchestrator"]
+    HH["⛏️ ΓHH<br/>Human"]
+    GPT["🐉 ChatGPT<br/>Architect"]
+    CX["🛠️ Codex<br/>Orchestrator"]
 
     HH <-->|Ideas & Decisions| GPT
     GPT -->|Goals| CX
@@ -46,13 +46,13 @@ flowchart TD
     GM --> QC
     LLM -.-> QC
 
-    QC --> DT["🔵 Duet<br/>Independent Review"]
+    QC --> DT["🔵 Duet/Dot<br/>Independent Review"]
     DT -->|Retry| CX
     DT -->|Ready| HH
     HH -->|Approve| GLINT["✨ GLINT · Ship it!"]
 
     MU["🦋 Muse · Intel"] -.-> GPT
-    CTX["📚 Context Mode"] -.-> CX
+    CTX["📚 Ctx Plug."] -.-> CX
 
     style HH fill:#6b4141,stroke:#b58d80,color:#fff
     style GPT fill:#106b55,stroke:#34d399,color:#fff
