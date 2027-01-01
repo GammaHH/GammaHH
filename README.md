@@ -66,7 +66,7 @@ flowchart TD
     DT -->|Ready| HH
     HH -->|Approve| GLINT["✨ GLINT · Ship it!"]
 
-    MU["🦋 Muse · Intel"] -.-> GPT
+    MU["🦋 Muse<br/>Web suffer"] -.-> GPT
     CTX["📚 Ctx Plug."] -.-> CX
 
     style HH fill:#6b4141,stroke:#b58d80,color:#fff
